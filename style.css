@@ -1,0 +1,26 @@
+body{
+    background-color: black;
+    color: white;
+}
+
+input{
+    height:50px;
+    width: 200px;
+    border: none;
+    border-radius: 10px;
+    padding-left: 20px;
+    font-size: 18px;
+    outline: none;
+}
+
+button{
+    height:40px;
+    width: fit-content;
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    outline: none;
+}
